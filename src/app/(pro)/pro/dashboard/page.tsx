@@ -10,7 +10,6 @@ export default async function ProDashboardPage() {
 
   let totalClients = 0
   let sessionsThisMonth = 0
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   let recentSessions: any[] = []
 
   if (user) {

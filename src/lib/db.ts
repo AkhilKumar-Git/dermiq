@@ -159,7 +159,6 @@ export const getRecentAnalyses = async (limit = 5): Promise<Analysis[]> => {
   return (data ?? []).map(mapAnalysis)
 }
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
 const mapAnalysis = (r: any): Analysis => ({
   id: r.id,
   score: r.score,
@@ -218,7 +217,6 @@ export const getRecentWardrobeSessions = async (limit = 5): Promise<WardrobeSess
   return (data ?? []).map(mapWardrobe)
 }
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
 const mapWardrobe = (r: any): WardrobeSession => ({
   id: r.id,
   occasion: r.occasion,
@@ -458,7 +456,6 @@ export const addClient = async (
   return mapClient(data)
 }
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
 const mapClient = (r: any): Client => ({
   id: r.id,
   proId: r.pro_id,
@@ -580,7 +577,6 @@ export const getProStats = async (): Promise<{
   }
 }
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
 const mapProSession = (r: any): ProSession => ({
   id: r.id,
   proId: r.pro_id,

@@ -10,9 +10,7 @@ export default async function ConsumerDashboardPage() {
     data: { user },
   } = await supabase.auth.getUser()
 
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   let lastAnalysis: any = null
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   let recentActivities: any[] = []
 
   if (user) {
